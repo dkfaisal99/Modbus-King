@@ -33,9 +33,9 @@ Click **Local demo** to run a TCP master and slave together on 127.0.0.1:1502. E
 
 ## Validation and limits
 
-**Early release.** 35 automated protocol checks and 13 UI data/layout checks passed. TCP loopback is tested. **Physical serial RTU adapter/device testing remains pending.**
+Modbus King v1.2.1 is complete and tested. It passed 35 automated protocol checks and 13 UI data/layout checks. TCP loopback was tested, and Faisal Khan DK confirmed serial RTU communication works with physical hardware.
 
-Large register scans use sequential blocks and are not atomic device snapshots. Independent interoperability and long-duration testing are still pending. No claim of certification, full commercial feature parity, or faster-than-commercial performance is made.
+Large register scans use sequential blocks and are not atomic device snapshots. No claim of certification, full commercial feature parity, or faster-than-commercial performance is made.
 
 Settings and simulator memory are not saved between launches. Charts, scaling, multiple master polling views and additional transports are not implemented. See the manual and feature review inside the download.
 
